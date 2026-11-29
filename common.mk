@@ -247,6 +247,10 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     MotoCommonOverlay
 
+# QtiTelephony (com.qti.phone) is the A17 QTI build, privileged: allowlist its permissions
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/permissions/privapp-permissions-qti-phone.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-qti-phone.xml
+
 # Permissions
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.audio.pro.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.audio.pro.xml \
