@@ -33,7 +33,6 @@ PRODUCT_PROPERTY_OVERRIDES += \
     persist.vendor.audio.fluence.speaker=false \
     persist.vendor.audio.vbat.enabled=false \
     persist.vendor.audio.voicecall.speaker.stereo=false \
-    ro.vendor.perf-hal.ver=2.2 \
     vendor.audio.feature.concurrent_capture.enable=false \
     vendor.audio.feature.dynamic_ecns.enable=false \
     vendor.audio.feature.spkr_prot.enable=false \
