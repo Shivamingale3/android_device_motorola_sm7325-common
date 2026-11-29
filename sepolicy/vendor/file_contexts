@@ -4,3 +4,7 @@
 
 # Lights
 /(vendor|system/vendor)/bin/hw/android\.hardware\.lights-service\.(berlna|xpeng)    u:object_r:hal_light_default_exec:s0
+
+# ION (kernel 5.4 has no dma-buf heaps here). Android 17 platform policy keeps the ion_device type
+# but no longer labels /dev/ion, so it ends up as "device" and every ION user is denied.
+/dev/ion                                                u:object_r:ion_device:s0
