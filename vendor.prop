@@ -102,6 +102,9 @@ ro.config.media_vol_steps=30
 ro.config.vc_call_vol_steps=8
 
 # Bluetooth
+# The HIDL audio HAL has no Bluetooth audio provider of its own: use the AOSP one
+# (hardware/interfaces opt-in; the QTI default rejects it and BT never turns on).
+ro.vendor.bluetooth.audio.use_aosp_hal=true
 bluetooth.device.class_of_device=90,2,12
 bluetooth.hardware.power.idle_cur_ma=6
 bluetooth.hardware.power.operating_voltage_mv=3700
