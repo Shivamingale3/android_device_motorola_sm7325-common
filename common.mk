@@ -243,9 +243,10 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/media/yupik/media_profiles_yupik_v1.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_yupik_v1.xml
 
 # Moto hardware
-# TODO(penguin): MotoActions depends on org.lineageos.settings.resources; port it later.
 PRODUCT_PACKAGES += \
-    MotoCommonOverlay
+    MotoActions \
+    MotoCommonOverlay \
+    MotoExtTelephony
 
 # QtiTelephony (com.qti.phone) is the A17 QTI build, privileged: allowlist its permissions
 PRODUCT_COPY_FILES += \

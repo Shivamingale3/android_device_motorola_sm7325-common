@@ -32,3 +32,7 @@ r_dir_file(system_server, vendor_sysfs_battery_supply)
 
 # Motorola camera HAL enumerates every system property at start: noise only
 dontaudit hal_camera_default property_type:file r_file_perms;
+
+# High touch polling rate: init rc writes the Goodix interpolation node on persist.sys.touch.high_polling
+get_prop(vendor_init, touch_high_polling_prop)
+allow vendor_init vendor_sysfs_touchpanel:file w_file_perms;

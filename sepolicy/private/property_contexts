@@ -1,0 +1,1 @@
+persist.sys.touch.high_polling    u:object_r:touch_high_polling_prop:s0 exact bool
