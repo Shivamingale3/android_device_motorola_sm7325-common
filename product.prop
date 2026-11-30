@@ -19,3 +19,8 @@ persist.vendor.rcs.singlereg.feature=1
 
 # System server
 arm64.memtag.process.system_server=off
+
+# Camera: apps allowed QTI's privileged camera paths (HFR/slow motion sessions with YUV outputs, aux cameras).
+# persist.vendor.camera.* is a system-owned property type (QTI system_restricted_prop), so init drops it
+# from /vendor/build.prop: it must be set from a system-side partition.
+persist.vendor.camera.privapp.list=com.motorola.camera3,org.lineageos.aperture
