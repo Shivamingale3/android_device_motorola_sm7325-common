@@ -177,3 +177,10 @@ on property:init.svc.vendor.per_mgr=running
 
 on property:sys.shutdown.requested=*
     stop vendor.per_proxy
+
+on early-init
+    # Software AAC for recording: the QTI audio component's lahaina config sets
+    # vendor.audio.hw.aac.encoder=true after our vendor.prop (last value wins). With it true the QTI
+    # recorder asks for a hardware AAC encoder that exists only over OMX (gone on A17) and camera
+    # video fails. Set before mediaserver starts.
+    setprop vendor.audio.hw.aac.encoder false
