@@ -3,7 +3,6 @@
 allow {
     appdomain
     bootanim
-    mediacodec
     mediaserver
     mediaswcodec
     surfaceflinger

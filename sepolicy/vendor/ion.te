@@ -6,6 +6,7 @@ allow {
     hal_camera_default
     hal_fingerprint_default
     hal_graphics_allocator_default
+    mediacodec
     tee
     vendor_hal_gatekeeper_qti
     vendor_hal_keymaster_qti
