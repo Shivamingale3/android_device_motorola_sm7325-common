@@ -35,7 +35,9 @@ vendor.audio.enable.mirrorlink=false
 vendor.audio.flac.sw.decoder.24bit=true
 vendor.audio.hal.boot.timeout.ms=20000
 vendor.audio.hal.output.suspend.supported=true
-vendor.audio.hw.aac.encoder=true
+# Off: the QTI recorder then asks for a hardware AAC encoder that exists only over OMX (gone on A17),
+# so MediaRecorder fails ("Failed to create audio encoder") and camera video cannot start.
+vendor.audio.hw.aac.encoder=false
 vendor.audio.offload.buffer.size.kb=32
 vendor.audio.offload.gapless.enabled=true
 vendor.audio.offload.multiaac.enable=true
