@@ -36,3 +36,9 @@ dontaudit hal_camera_default property_type:file r_file_perms;
 # High touch polling rate: init rc writes the Goodix interpolation node on persist.sys.touch.high_polling
 get_prop(vendor_init, touch_high_polling_prop)
 allow vendor_init vendor_sysfs_touchpanel:file w_file_perms;
+
+# Limit charging to 80%: init rc programs the Motorola adaptive charge driver on persist.sys.charge_limit
+type vendor_sysfs_adaptive_charge, fs_type, sysfs_type;
+get_prop(vendor_init, charge_limit_prop)
+allow vendor_init vendor_sysfs_adaptive_charge:dir search;
+allow vendor_init vendor_sysfs_adaptive_charge:file { setattr w_file_perms };
