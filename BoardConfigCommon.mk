@@ -183,3 +183,9 @@ WPA_SUPPLICANT_VERSION := VER_0_8_X
 
 # inherit from the proprietary version
 include vendor/motorola/sm7325-common/BoardConfigVendor.mk
+
+# HyperOS port (64-bit-only system, no 32-bit linker/libs): run the audio HAL service as 64-bit.
+# The 64-bit audio HAL libs (lib64/hw/audio.primary.lahaina.so, android.hardware.audio@*-impl) ship anyway.
+SOONG_CONFIG_NAMESPACES += android_hardware_audio
+SOONG_CONFIG_android_hardware_audio += run_64bit
+SOONG_CONFIG_android_hardware_audio_run_64bit := true
